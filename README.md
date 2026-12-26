@@ -4,7 +4,19 @@
 
 支援手機手寫簽名、自動歸檔簽名圖檔、一頁式活動介紹與 QR Code 投影頁，以及一鍵匯出 **A4 直式簽名手冊 PDF**、**學員資料 Excel（`.xlsx`）** 與 **全國教師在職進修網時數匯入 CSV**。
 
-> 👉 **初次使用請直接閱讀 [安裝與部署指南（INSTALL.md）](./INSTALL.md)**，無需程式背景，約 5 分鐘即可完成屬於自己的獨立系統。
+> 👉 **想要手動安裝請見 [安裝與部署指南（INSTALL.md）](./INSTALL.md)**，無需程式背景，約 5 分鐘即可完成屬於自己的獨立系統。
+
+---
+
+## 🤖 讓 AI 幫你安裝
+
+如果你正在使用 **Antigravity、Claude Code、Codex、Cursor、Gemini CLI** 等 AI 代理工具，直接複製以下指令貼給 AI 即可：
+
+```text
+請幫我安裝 https://github.com/hzenyi/online-meeting-checkin
+```
+
+AI 會先讀取本倉庫的 [`AGENTS.md`](./AGENTS.md)，自動偵測你的電腦環境（Node.js / clasp / Git），再**詢問你要由 AI 協助安裝工具半自動部署，或改走免裝任何軟體的瀏覽器一步一步陪跑模式**，不會在未經同意下安裝任何程式。
 
 ---
 
@@ -47,6 +59,7 @@
 online-meeting-checkin/
 ├── README.md               # 專案總覽（本檔）
 ├── INSTALL.md              # 一步一步引導安裝與部署指南
+├── AGENTS.md               # 給 AI 代理工具讀的自動安裝引導規範
 ├── LICENSE                 # MIT 開源授權條款
 ├── .gitignore              # 忽略 .clasp.json、金鑰與系統暫存檔
 └── src/
